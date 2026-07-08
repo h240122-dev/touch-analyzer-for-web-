@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tap Analyzer</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📱 Tap Analyzer</h1>
+
+<div id="tapArea">
+Tap Here
+</div>
+
+<div class="info">
+
+<p>Count
+<span id="count">0</span>
+</p>
+
+<p>Last Interval
+<span id="last">0</span> ms
+</p>
+
+<p>Average
+<span id="avg">0</span> ms
+</p>
+
+<p>TPS
+<span id="tps">0</span>
+</p>
+
+</div>
+
+<input
+id="goal"
+type="number"
+placeholder="Goal">
+
+<p>
+Estimated Time
+<span id="estimate">-</span>
+</p>
+
+<button id="reset">
+Reset
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
